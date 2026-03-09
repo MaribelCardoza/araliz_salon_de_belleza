@@ -1,0 +1,23 @@
+[
+    {
+        "id": "1",
+        "name": "Corte de Cabello",
+        "description": "Estilo moderno y clásico para caballeros.",
+        "image": "https://via.placeholder.com/300x200",
+        "category": "Barbería"
+    },
+    {
+        "id": "2",
+        "name": "Manicura Spa",
+        "description": "Cuidado completo para tus manos y uñas.",
+        "image": "https://via.placeholder.com/300x200",
+        "category": "Estética"
+    },
+    {
+        "id": "3",
+        "name": "Masaje Relajante",
+        "description": "Sesión de 60 minutos para liberar estrés.",
+        "image": "https://via.placeholder.com/300x200",
+        "category": "Spa"
+    }
+]
